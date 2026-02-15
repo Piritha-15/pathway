@@ -1,0 +1,6 @@
+[submodule "pathway"]
+	path = pathway
+	url = https://github.com/pathwaycom/pathway.git
+[submodule "llm-app"]
+	path = llm-app
+	url = https://github.com/pathwaycom/llm-app.git
